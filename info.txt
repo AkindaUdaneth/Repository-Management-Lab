@@ -1,0 +1,1 @@
+This repository is for the SE3022 Case Study Project Lab 03, focusing on Git and GitHub management.
